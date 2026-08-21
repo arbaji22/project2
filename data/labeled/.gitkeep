@@ -1,0 +1,2 @@
+# Labeled multi-score records for Stage 3 training (JSON / JSONL).
+# Populate via: cpe evaluate ... --labels-out data/labeled/foo.json
